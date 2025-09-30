@@ -1,0 +1,53 @@
+*{
+	background-color:lightgrey ;
+
+}
+body{
+	margin-left: 20px;
+	margin-right: 20px;
+	text-align: center;
+}
+main{
+	display:grid;
+	grid-template-columns: 300px 300px 300px 300px;
+	grid-template-rows:2fr 2fr 2fr 2fr ;
+	grid-column-gap: 5px ;
+	grid-row-gap: 5px;																										`																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																						``
+
+}
+img{
+	width: 250px;
+	height: 250px;
+	border-radius: 5px;
+	margin-left:20px ;
+	margin-right:600px ;
+}
+
+nav ul{
+	align-items: center;
+	list-style-type: none;
+	background-color:lightgrey ;
+	padding: 0px;
+	margin: 0px;
+	overflow: hidden;
+}
+nav a{align-items: center;
+	background-color: lightgrey;
+	color: black;
+	text-decoration: none;
+	padding: 15px;
+	display: block;
+	text-align: center;
+}
+nav a:hover{
+	background-color: whitesmoke;
+	font-weight: bolder;
+}
+nav li{align-items: center;
+	background-color: lightgrey;
+	float: left;
+	color: #724000;
+}
+section{
+	text-align: center;
+}
